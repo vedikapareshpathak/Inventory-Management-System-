@@ -1,0 +1,301 @@
+2026-01-05 00:13:31.775 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 00:13:31.807 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 00:13:31.834 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 00:13:31.834 +05:30 [INF] Hosting environment: Development
+2026-01-05 00:13:31.834 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 00:18:30.256 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 00:18:30.309 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 00:18:30.431 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 00:18:30.432 +05:30 [INF] Hosting environment: Development
+2026-01-05 00:18:30.432 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 00:27:28.429 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 00:27:28.447 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 00:27:28.484 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 00:27:28.484 +05:30 [INF] Hosting environment: Development
+2026-01-05 00:27:28.484 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 00:30:09.393 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 00:30:09.414 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 00:30:09.452 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 00:30:09.452 +05:30 [INF] Hosting environment: Development
+2026-01-05 00:30:09.452 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 00:30:22.566 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger - null null
+2026-01-05 00:30:22.883 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger - 301 null null 330.8291ms
+2026-01-05 00:30:22.890 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/index.html - null null
+2026-01-05 00:30:23.056 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/index.html - 200 null text/html;charset=utf-8 166.2241ms
+2026-01-05 00:30:23.076 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/swagger-ui.css - null null
+2026-01-05 00:30:23.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/index.css - null null
+2026-01-05 00:30:23.081 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/swagger-ui-bundle.js - null null
+2026-01-05 00:30:23.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/index.js - null null
+2026-01-05 00:30:23.081 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/swagger-ui-standalone-preset.js - null null
+2026-01-05 00:30:23.087 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/index.js - 200 null application/javascript;charset=utf-8 6.4144ms
+2026-01-05 00:30:23.087 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 00:30:23.087 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 00:30:23.180 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 92.8743ms
+2026-01-05 00:30:23.185 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/index.css - 200 152 text/css 104.1499ms
+2026-01-05 00:30:23.194 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/swagger-ui-standalone-preset.js - 200 77848 text/javascript 114.0288ms
+2026-01-05 00:30:23.194 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/swagger-ui.css - 200 26248 text/css 118.5514ms
+2026-01-05 00:30:23.200 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/swagger-ui-bundle.js - 200 424871 text/javascript 119.7214ms
+2026-01-05 00:30:23.318 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 230.3476ms
+2026-01-05 00:30:23.357 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 00:30:23.366 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/favicon-32x32.png - null null
+2026-01-05 00:30:23.369 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.626ms
+2026-01-05 00:30:23.369 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/favicon-32x32.png - 200 628 image/png 3.0329ms
+2026-01-05 00:42:30.710 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 00:42:30.768 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 00:42:30.847 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 00:42:30.847 +05:30 [INF] Hosting environment: Development
+2026-01-05 00:42:30.847 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 00:42:42.222 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 00:42:42.222 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 00:42:42.264 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 53.044ms
+2026-01-05 00:42:42.361 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.1428ms
+2026-01-05 00:42:42.388 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 00:42:42.449 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 61.8264ms
+2026-01-05 11:29:21.002 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 11:29:21.022 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 11:29:21.056 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 11:29:21.056 +05:30 [INF] Hosting environment: Development
+2026-01-05 11:29:21.056 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 11:29:32.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 11:29:32.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 11:29:32.256 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 48.0432ms
+2026-01-05 11:29:32.343 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 135.5678ms
+2026-01-05 11:29:32.369 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 11:29:32.421 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 52.5094ms
+2026-01-05 11:30:00.499 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7197/api/products - application/json 165
+2026-01-05 11:30:00.516 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 11:30:00.547 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 13:05:50.631 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 13:05:50.650 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 13:05:50.684 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 13:05:50.685 +05:30 [INF] Hosting environment: Development
+2026-01-05 13:05:50.685 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 13:06:02.636 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 13:06:02.636 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 13:06:02.709 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 85.6219ms
+2026-01-05 13:06:02.811 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 187.3173ms
+2026-01-05 13:06:02.839 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 13:06:02.885 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 46.1679ms
+2026-01-05 13:06:57.109 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7197/api/products - application/json 177
+2026-01-05 13:06:57.137 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 13:06:57.169 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:28:00.244 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 18:28:00.265 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 18:28:00.308 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 18:28:00.308 +05:30 [INF] Hosting environment: Development
+2026-01-05 18:28:00.308 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 18:28:13.456 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 18:28:13.456 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 18:28:13.500 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 57.3336ms
+2026-01-05 18:28:13.590 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 147.4372ms
+2026-01-05 18:28:13.671 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 18:28:13.742 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 71.6146ms
+2026-01-05 18:29:11.222 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7197/api/products - application/json 177
+2026-01-05 18:29:11.252 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:29:11.290 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:29:11.827 +05:30 [INF] Product added: Mobile Phone
+2026-01-05 18:29:11.847 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:29:11.856 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Add (Inventory.API) in 536.1551ms
+2026-01-05 18:29:11.856 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:29:11.857 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7197/api/products - 200 null text/plain; charset=utf-8 635.0685ms
+2026-01-05 18:29:44.030 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/products - null null
+2026-01-05 18:29:44.072 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:29:44.081 +05:30 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:29:44.142 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:29:44.152 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetAll (Inventory.API) in 70.7121ms
+2026-01-05 18:29:44.152 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:29:44.152 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/products - 200 null application/json; charset=utf-8 122.3866ms
+2026-01-05 18:30:45.230 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:7197/api/products - application/json; charset=utf-8 null
+2026-01-05 18:30:45.231 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:30:45.231 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:30:45.256 +05:30 [INF] Product added: Console Item
+2026-01-05 18:30:45.258 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:30:45.261 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Add (Inventory.API) in 29.7067ms
+2026-01-05 18:30:45.261 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:30:45.262 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:7197/api/products - 200 null text/plain; charset=utf-8 31.6178ms
+2026-01-05 18:43:07.017 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 18:43:07.036 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 18:43:07.069 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 18:43:07.069 +05:30 [INF] Hosting environment: Development
+2026-01-05 18:43:07.069 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 18:43:15.952 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/index.html - null null
+2026-01-05 18:43:16.332 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/index.html - 200 null text/html;charset=utf-8 389.7261ms
+2026-01-05 18:43:16.342 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 18:43:16.342 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 18:43:16.379 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 36.0755ms
+2026-01-05 18:43:16.423 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.3246ms
+2026-01-05 18:43:16.444 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 18:43:16.461 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.7401ms
+2026-01-05 18:43:55.393 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7197/api/Products - application/json 154
+2026-01-05 18:43:55.405 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:43:55.449 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:43:55.940 +05:30 [INF] Product added: rr
+2026-01-05 18:43:55.960 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:43:55.967 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Add (Inventory.API) in 511.4692ms
+2026-01-05 18:43:55.967 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:43:55.967 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7197/api/Products - 200 null text/plain; charset=utf-8 574.2829ms
+2026-01-05 18:44:03.905 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products - null null
+2026-01-05 18:44:03.907 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:44:03.910 +05:30 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:44:03.940 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:44:03.949 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetAll (Inventory.API) in 38.6859ms
+2026-01-05 18:44:03.949 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:44:03.949 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products - 200 null application/json; charset=utf-8 43.8514ms
+2026-01-05 18:44:49.588 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products/101 - null null
+2026-01-05 18:44:49.589 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:44:49.592 +05:30 [INF] Route matched with {action = "GetById", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:44:49.659 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-01-05 18:44:49.659 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetById (Inventory.API) in 67.2182ms
+2026-01-05 18:44:49.659 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:44:49.660 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products/101 - 404 null text/plain; charset=utf-8 71.505ms
+2026-01-05 18:44:59.345 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products/7 - null null
+2026-01-05 18:44:59.345 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:44:59.346 +05:30 [INF] Route matched with {action = "GetById", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:44:59.350 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-01-05 18:44:59.351 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetById (Inventory.API) in 4.8858ms
+2026-01-05 18:44:59.351 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:44:59.351 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products/7 - 404 null text/plain; charset=utf-8 6.0184ms
+2026-01-05 18:45:30.917 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products/3 - null null
+2026-01-05 18:45:30.917 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:45:30.917 +05:30 [INF] Route matched with {action = "GetById", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:45:30.919 +05:30 [INF] Executing OkObjectResult, writing value of type 'Inventory.Domain.Product'.
+2026-01-05 18:45:30.919 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetById (Inventory.API) in 1.9423ms
+2026-01-05 18:45:30.920 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:45:30.920 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products/3 - 200 null application/json; charset=utf-8 3.4424ms
+2026-01-05 18:45:41.272 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:7197/api/Products/3 - null null
+2026-01-05 18:45:41.272 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:45:41.275 +05:30 [INF] Route matched with {action = "Delete", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Delete(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:45:41.325 +05:30 [INF] Product deleted: 3
+2026-01-05 18:45:41.325 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:45:41.326 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Delete (Inventory.API) in 50.81ms
+2026-01-05 18:45:41.326 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:45:41.326 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:7197/api/Products/3 - 200 null text/plain; charset=utf-8 54.1034ms
+2026-01-05 18:46:02.136 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products/search?keyword=mobi - null null
+2026-01-05 18:46:02.136 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Search (Inventory.API)'
+2026-01-05 18:46:02.139 +05:30 [INF] Route matched with {action = "Search", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:46:02.186 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:46:02.186 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Search (Inventory.API) in 46.8692ms
+2026-01-05 18:46:02.186 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Search (Inventory.API)'
+2026-01-05 18:46:02.186 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products/search?keyword=mobi - 200 null application/json; charset=utf-8 50.4059ms
+2026-01-05 18:47:20.936 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7197/api/Products - application/json 155
+2026-01-05 18:47:20.937 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Update (Inventory.API)'
+2026-01-05 18:47:20.939 +05:30 [INF] Route matched with {action = "Update", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Update(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:47:20.998 +05:30 [INF] Product updated: 1
+2026-01-05 18:47:20.999 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:47:20.999 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Update (Inventory.API) in 59.8269ms
+2026-01-05 18:47:20.999 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Update (Inventory.API)'
+2026-01-05 18:47:20.999 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7197/api/Products - 200 null text/plain; charset=utf-8 63.6283ms
+2026-01-05 18:47:57.282 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:7197/api/Products/3 - null null
+2026-01-05 18:47:57.282 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:47:57.282 +05:30 [INF] Route matched with {action = "Delete", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Delete(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:47:57.286 +05:30 [INF] Product deleted: 3
+2026-01-05 18:47:57.287 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:47:57.287 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Delete (Inventory.API) in 4.8476ms
+2026-01-05 18:47:57.287 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:47:57.287 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:7197/api/Products/3 - 200 null text/plain; charset=utf-8 5.4532ms
+2026-01-05 18:48:50.691 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/index.html - null null
+2026-01-05 18:48:50.702 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/index.html - 200 null text/html;charset=utf-8 10.7382ms
+2026-01-05 18:48:50.722 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 18:48:50.723 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 18:48:50.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 1.2959ms
+2026-01-05 18:48:50.756 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.9353ms
+2026-01-05 18:48:50.780 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 18:48:50.783 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2.5406ms
+2026-01-05 18:49:05.920 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:7197/api/Products/1 - null null
+2026-01-05 18:49:05.920 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:49:05.920 +05:30 [INF] Route matched with {action = "Delete", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Delete(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:49:05.979 +05:30 [INF] Product deleted: 1
+2026-01-05 18:49:05.980 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:49:05.980 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Delete (Inventory.API) in 59.4948ms
+2026-01-05 18:49:05.980 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:49:05.980 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:7197/api/Products/1 - 200 null text/plain; charset=utf-8 60.1249ms
+2026-01-05 18:53:25.821 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/api/Products - null null
+2026-01-05 18:53:25.822 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:53:25.822 +05:30 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:53:25.840 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:53:25.841 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetAll (Inventory.API) in 18.7321ms
+2026-01-05 18:53:25.841 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:53:25.841 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/api/Products - 200 null application/json; charset=utf-8 19.8374ms
+2026-01-05 18:56:12.062 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 18:56:12.114 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 18:56:12.206 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 18:56:12.207 +05:30 [INF] Hosting environment: Development
+2026-01-05 18:56:12.207 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 18:56:47.756 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:7197/api/products - application/json; charset=utf-8 null
+2026-01-05 18:56:47.842 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:56:47.868 +05:30 [INF] Route matched with {action = "Add", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Add(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:56:48.593 +05:30 [INF] Product added: rrr
+2026-01-05 18:56:48.613 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:56:48.628 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Add (Inventory.API) in 753.1733ms
+2026-01-05 18:56:48.629 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Add (Inventory.API)'
+2026-01-05 18:56:48.633 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:7197/api/products - 200 null text/plain; charset=utf-8 890.0087ms
+2026-01-05 18:56:52.851 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7197/api/products - null null
+2026-01-05 18:56:52.854 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:56:52.856 +05:30 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:56:52.932 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:56:52.940 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetAll (Inventory.API) in 83.6484ms
+2026-01-05 18:56:52.940 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetAll (Inventory.API)'
+2026-01-05 18:56:52.940 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7197/api/products - 200 null application/json; charset=utf-8 89.1508ms
+2026-01-05 18:57:19.561 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7197/api/products/2 - null null
+2026-01-05 18:57:19.564 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:57:19.568 +05:30 [INF] Route matched with {action = "GetById", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:57:19.577 +05:30 [INF] Executing OkObjectResult, writing value of type 'Inventory.Domain.Product'.
+2026-01-05 18:57:19.578 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetById (Inventory.API) in 10.06ms
+2026-01-05 18:57:19.578 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:57:19.578 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7197/api/products/2 - 200 null application/json; charset=utf-8 17.2137ms
+2026-01-05 18:58:25.844 +05:30 [INF] Request starting HTTP/1.1 PUT https://localhost:7197/api/products - application/json; charset=utf-8 null
+2026-01-05 18:58:25.845 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Update (Inventory.API)'
+2026-01-05 18:58:25.848 +05:30 [INF] Route matched with {action = "Update", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Update(Inventory.Domain.Product) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:58:25.919 +05:30 [INF] Product updated: 2
+2026-01-05 18:58:25.919 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:58:25.920 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Update (Inventory.API) in 71.8676ms
+2026-01-05 18:58:25.920 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Update (Inventory.API)'
+2026-01-05 18:58:25.920 +05:30 [INF] Request finished HTTP/1.1 PUT https://localhost:7197/api/products - 200 null text/plain; charset=utf-8 75.6923ms
+2026-01-05 18:58:38.939 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7197/api/products/2 - null null
+2026-01-05 18:58:38.940 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:58:38.941 +05:30 [INF] Route matched with {action = "GetById", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetById(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:58:38.944 +05:30 [INF] Executing OkObjectResult, writing value of type 'Inventory.Domain.Product'.
+2026-01-05 18:58:38.944 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.GetById (Inventory.API) in 3.674ms
+2026-01-05 18:58:38.944 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.GetById (Inventory.API)'
+2026-01-05 18:58:38.945 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7197/api/products/2 - 200 null application/json; charset=utf-8 5.7026ms
+2026-01-05 18:58:50.317 +05:30 [INF] Request starting HTTP/1.1 DELETE https://localhost:7197/api/products/2 - null null
+2026-01-05 18:58:50.318 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:58:50.321 +05:30 [INF] Route matched with {action = "Delete", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Delete(Int32) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:58:50.328 +05:30 [INF] Product deleted: 2
+2026-01-05 18:58:50.328 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-01-05 18:58:50.329 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Delete (Inventory.API) in 7.8879ms
+2026-01-05 18:58:50.329 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Delete (Inventory.API)'
+2026-01-05 18:58:50.329 +05:30 [INF] Request finished HTTP/1.1 DELETE https://localhost:7197/api/products/2 - 200 null text/plain; charset=utf-8 11.9308ms
+2026-01-05 18:59:30.400 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7197/api/products/search?keyword=rrr - null null
+2026-01-05 18:59:30.400 +05:30 [INF] Executing endpoint 'Inventory.API.Controllers.ProductsController.Search (Inventory.API)'
+2026-01-05 18:59:30.401 +05:30 [INF] Route matched with {action = "Search", controller = "Products"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Search(System.String) on controller Inventory.API.Controllers.ProductsController (Inventory.API).
+2026-01-05 18:59:30.413 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventory.Domain.Product, Inventory.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-05 18:59:30.413 +05:30 [INF] Executed action Inventory.API.Controllers.ProductsController.Search (Inventory.API) in 11.5732ms
+2026-01-05 18:59:30.413 +05:30 [INF] Executed endpoint 'Inventory.API.Controllers.ProductsController.Search (Inventory.API)'
+2026-01-05 18:59:30.413 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7197/api/products/search?keyword=rrr - 200 null application/json; charset=utf-8 13.8223ms
+2026-01-05 19:00:19.173 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 19:00:19.197 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 19:00:19.236 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 19:00:19.237 +05:30 [INF] Hosting environment: Development
+2026-01-05 19:00:19.237 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 19:01:22.333 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 19:01:22.352 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 19:01:22.386 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 19:01:22.386 +05:30 [INF] Hosting environment: Development
+2026-01-05 19:01:22.386 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 19:02:12.076 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 19:02:12.107 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 19:02:12.161 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 19:02:12.161 +05:30 [INF] Hosting environment: Development
+2026-01-05 19:02:12.161 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 19:59:26.380 +05:30 [INF] Now listening on: https://localhost:7197
+2026-01-05 19:59:26.434 +05:30 [INF] Now listening on: http://localhost:5046
+2026-01-05 19:59:26.518 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-05 19:59:26.519 +05:30 [INF] Hosting environment: Development
+2026-01-05 19:59:26.519 +05:30 [INF] Content root path: C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.API
+2026-01-05 19:59:32.170 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_vs/browserLink - null null
+2026-01-05 19:59:32.171 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-05 19:59:32.222 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 67.7096ms
+2026-01-05 19:59:32.406 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/_vs/browserLink - 200 null text/javascript; charset=UTF-8 253.097ms
+2026-01-05 19:59:32.433 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - null null
+2026-01-05 19:59:32.486 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7197/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 53.1516ms

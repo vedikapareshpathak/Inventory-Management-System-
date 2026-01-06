@@ -1,0 +1,14 @@
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\bin\Debug\net10.0\Inventory.ConsoleClient.exe
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\bin\Debug\net10.0\Inventory.ConsoleClient.deps.json
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\bin\Debug\net10.0\Inventory.ConsoleClient.runtimeconfig.json
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\bin\Debug\net10.0\Inventory.ConsoleClient.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\bin\Debug\net10.0\Inventory.ConsoleClient.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.AssemblyInfoInputs.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.AssemblyInfo.cs
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.csproj.CoreCompileInputs.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\refint\Inventory.ConsoleClient.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\Inventory.ConsoleClient.genruntimeconfig.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.ConsoleClient\obj\Debug\net10.0\ref\Inventory.ConsoleClient.dll

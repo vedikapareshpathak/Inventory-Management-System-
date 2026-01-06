@@ -1,0 +1,17 @@
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Application.deps.json
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Application.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Application.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Domain.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Infrastructure.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Domain.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\bin\Debug\net10.0\Inventory.Infrastructure.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.csproj.AssemblyReference.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.AssemblyInfoInputs.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.AssemblyInfo.cs
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.csproj.CoreCompileInputs.cache
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventor.1DAC6D85.Up2Date
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\refint\Inventory.Application.dll
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\Inventory.Application.pdb
+C:\Users\VedikaPareshPathak\source\repos\InventoryManagementSystem\Inventory.Application\obj\Debug\net10.0\ref\Inventory.Application.dll

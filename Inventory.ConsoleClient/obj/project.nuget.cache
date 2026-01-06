@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "Utpw7+ZGwcs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\VedikaPareshPathak\\source\\repos\\InventoryManagementSystem\\Inventory.ConsoleClient\\Inventory.ConsoleClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VedikaPareshPathak\\.nuget\\packages\\system.net.http.json\\10.0.1\\system.net.http.json.10.0.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Net.Http.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\VedikaPareshPathak\\source\\repos\\InventoryManagementSystem\\Inventory.ConsoleClient\\Inventory.ConsoleClient.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\VedikaPareshPathak\\source\\repos\\InventoryManagementSystem\\Inventory.ConsoleClient\\Inventory.ConsoleClient.csproj",
+      "libraryId": "System.Net.Http.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
